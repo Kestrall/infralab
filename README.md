@@ -2,6 +2,8 @@
 
 Infrastructure DevOps Lab
 
+![Terraform](https://github.com/Kestrall/infralab/actions/workflows/terraform.yml/badge.svg)
+
 ## Technologies
 
 - Docker
